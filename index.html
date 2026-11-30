@@ -1,2 +1,212 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>البرق ⚡ | عرض المتجر</title><style>
-*{box-sizing:border-box}body{margin:0;background:#07101f;color:#eef4ff;font-family:system-ui,Tahoma,Arial}header{padding:24px;text-align:center;background:linear-gradient(120deg,#07142c,#173d82);border-bottom:1px solid #3679ff}h1{margin:0;color:#ffe34a;font-size:40px}header p{margin:8px 0 0;color:#cfddff}.wrap{max-width:950px;margin:auto;padding:20px}.hero{border:1px solid #3876ff;border-radius:22px;padding:32px 18px;text-align:center;background:radial-gradient(circle at 20% 0,#194ba1,#081328 65%)}.hero h2{font-size:30px;margin:0}.hero p{color:#c8d7f8;line-height:1.8}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:20px 0}.card{border:1px solid #3157a4;background:#101d35;border-radius:17px;padding:18px;text-align:center}.uc{font-size:24px;font-weight:800;color:#93c8ff}.price{font-size:22px;font-weight:bold;color:#ffe34a;margin:10px}.tag{font-size:12px;color:#adbfdf}.btn{border:0;border-radius:12px;background:#2569ff;color:white;padding:12px 18px;font-weight:700}.notice{border:1px solid #53627d;background:#19263a;border-radius:14px;padding:14px;color:#d5e2fa;line-height:1.8}footer{text-align:center;color:#9fb2d7;padding:25px}</style></head><body><header><h1>⚡ البرق</h1><p>عرض متجر الألعاب الرقمية</p></header><main class="wrap"><section class="hero"><h2>البرق — سرعة في التصميم، وضوح في العرض</h2><p>واجهة تجريبية لعرض الباقات ومظهر المتجر على الهاتف والكمبيوتر.</p><button class="btn" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">استعرض الباقات</button></section><p class="notice"><b>نسخة عرض:</b> المنتجات والأسعار هنا افتراضية، ولا توجد عمليات دفع أو طلبات أو شحن فعلي. يلزم التحقق من شروط البيع والتسجيل قبل تشغيل النشاط.</p><h2 id="products">الباقات — نموذج عرض</h2><section class="grid"><article class="card"><h3>باقة صغيرة</h3><div class="uc">60 UC</div><div class="price">3.39 ر.س</div><div class="tag">سعر مرجعي تجريبي</div></article><article class="card"><h3>باقة</h3><div class="uc">325 UC</div><div class="price">16.99 ر.س</div><div class="tag">سعر مرجعي تجريبي</div></article><article class="card"><h3>باقة متوسطة</h3><div class="uc">660 UC</div><div class="price">33.99 ر.س</div><div class="tag">سعر مرجعي تجريبي</div></article><article class="card"><h3>باقة كبيرة</h3><div class="uc">1800 UC</div><div class="price">84.99 ر.س</div><div class="tag">سعر مرجعي تجريبي</div></article></section><p class="notice">هذه الصفحة للعرض فقط. لا تجمع UID أو بيانات اتصال أو بيانات دفع.</p></main><footer>البرق ⚡ · نسخة عرض تجريبية</footer></body></html>
+
+
+
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>البرق | متجر الألعاب</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+
+ margin:0;background:#080d18;color:white;
+
+ font-family:Arial,sans-serif;
+
+}
+
+header{
+
+ padding:22px 18px;background:#101a2d;
+
+ display:flex;justify-content:space-between;
+
+ align-items:center;border-bottom:1px solid #243b60;
+
+}
+
+.logo{font-size:27px;font-weight:bold;color:#38bdf8}
+
+.logo span{color:#facc15}
+
+.hero{
+
+ text-align:center;padding:55px 20px 40px;
+
+ background:linear-gradient(145deg,#102b50,#080d18);
+
+}
+
+.hero h1{font-size:36px;margin:10px 0}
+
+.hero p{color:#b8c7dc;line-height:1.8}
+
+.tag{color:#facc15;font-weight:bold}
+
+.container{max-width:900px;margin:auto;padding:25px 16px}
+
+h2{text-align:center;margin:15px 0 25px}
+
+.products{
+
+ display:grid;grid-template-columns:repeat(2,1fr);gap:14px
+
+}
+
+.card{
+
+ background:#111c30;border:1px solid #263c5c;
+
+ border-radius:15px;padding:20px 12px;text-align:center;
+
+}
+
+.card h3{margin:8px 0;color:#e7f3ff}
+
+.price{font-size:23px;font-weight:bold;color:#38bdf8}
+
+small{color:#9aacc4}
+
+button{
+
+ border:0;border-radius:9px;padding:12px 18px;
+
+ background:#facc15;color:#111;font-weight:bold;
+
+ cursor:pointer;margin-top:13px;width:100%;
+
+}
+
+.info{
+
+ background:#111c30;padding:20px;border-radius:14px;
+
+ margin-top:25px;line-height:2;color:#cbd5e1;
+
+}
+
+footer{text-align:center;padding:28px;color:#8294aa}
+
+@media(min-width:650px){
+
+ .products{grid-template-columns:repeat(4,1fr)}
+
+ .hero h1{font-size:48px}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+ <div class="logo">⚡ البرق <span>UC</span></div>
+
+ <div>متجر الألعاب</div>
+
+</header>
+
+<section class="hero">
+
+ <div class="tag">⚡ أهلاً بك في البرق</div>
+
+ <h1>عالم الشدات بين يديك</h1>
+
+ <p>وجهتك الرقمية لعالم الألعاب<br>
+
+ اختر باقتك وتعرّف على تفاصيلها.</p>
+
+</section>
+
+<main class="container">
+
+ <h2>🎮 باقات PUBG MOBILE</h2>
+
+ <div class="products">
+
+  <div class="card">
+
+   <h3>60 UC</h3>
+
+   <div class="price">3.39 ر.س</div>
+
+   <small>باقة تجريبية</small>
+
+   <button onclick="alert('هذه نسخة عرض تجريبية')">عرض التفاصيل</button>
+
+  </div>
+
+  <div class="card">
+
+   <h3>325 UC</h3>
+
+   <div class="price">16.99 ر.س</div>
+
+   <small>باقة تجريبية</small>
+
+   <button onclick="alert('هذه نسخة عرض تجريبية')">عرض التفاصيل</button>
+
+  </div>
+
+  <div class="card">
+
+   <h3>660 UC</h3>
+
+   <div class="price">33.99 ر.س</div>
+
+   <small>باقة تجريبية</small>
+
+   <button onclick="alert('هذه نسخة عرض تجريبية')">عرض التفاصيل</button>
+
+  </div>
+
+  <div class="card">
+
+   <h3>1800 UC</h3>
+
+   <div class="price">84.99 ر.س</div>
+
+   <small>باقة تجريبية</small>
+
+   <button onclick="alert('هذه نسخة عرض تجريبية')">عرض التفاصيل</button>
+
+  </div>
+
+ </div>
+
+ <div class="info">
+
+  <h3>عن متجر البرق ⚡</h3>
+
+  متجر البرق واجهة تجريبية لعرض باقات الألعاب.
+
+  الأسعار المعروضة مرجعية وليست عروض بيع مؤكدة.
+
+  لا يتم استقبال المدفوعات أو تنفيذ عمليات الشحن من هذه الصفحة.
+
+ </div>
+
+</main>
+
+<footer>
+
+ © 2026 البرق UC — جميع الحقوق محفوظة
+
+</footer>
+
+</body>
+
+</html>
